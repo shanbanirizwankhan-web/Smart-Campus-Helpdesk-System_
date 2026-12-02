@@ -1,0 +1,47 @@
+Illustrative console session (exact spacing may vary by terminal)
+
+====================================
+  SMART CAMPUS HELPDESK SYSTEM
+====================================
+1. Register New Complaint
+2. Search Complaint
+3. View All Complaints
+4. Update Complaint Status
+5. Admin Dashboard
+6. Exit
+
+Enter Your Choice: 1
+
+Enter Student ID: 501
+Enter Student Name: Ali Khan
+
+Select Complaint Category:
+1. Electricity
+2. Computer Lab
+3. Hostel
+4. Internet / Wi-Fi
+5. Library
+Enter Category: 1
+
+Complaint Registered Successfully!
+Your Complaint ID: 1001
+
+====================================
+  SMART CAMPUS HELPDESK SYSTEM
+====================================
+1. Register New Complaint
+2. Search Complaint
+3. View All Complaints
+4. Update Complaint Status
+5. Admin Dashboard
+6. Exit
+
+Enter Your Choice: 3
+
+===== ALL COMPLAINTS =====
+
+Complaint ID: 1001
+Student ID: 501
+Student Name: Ali Khan
+Category: Electricity
+Status: Pending

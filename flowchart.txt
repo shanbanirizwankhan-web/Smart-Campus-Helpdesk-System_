@@ -1,0 +1,57 @@
+SMART CAMPUS HELPDESK SYSTEM — FLOW DESCRIPTION
+
+START
+  |
+  v
+Initialize total complaint count to 0
+  |
+  v
+Display main menu
+  |
+  v
+Read menu choice
+  |
+  +--> 1: Register complaint
+  |       Check capacity
+  |       Read student ID and name
+  |       Read category choice
+  |       Assign category and Pending status
+  |       Assign next complaint ID
+  |       Increase total
+  |
+  +--> 2: Search complaint by ID
+  |       Linear search through stored complaint IDs
+  |       Show details if found; otherwise show not found
+  |
+  +--> 3: View all complaints
+  |       If total is zero, show no-records message
+  |       Otherwise display every stored complaint
+  |
+  +--> 4: Update complaint status
+  |       Search by complaint ID
+  |       If found, choose Pending or Resolved
+  |       Reject an invalid status choice
+  |
+  +--> 5: Admin dashboard
+  |       Count Pending and Resolved records
+  |       Display total and status counts
+  |
+  +--> 6: Exit
+  |
+  +--> Other: Display invalid menu choice
+  |
+  v
+Is menu choice 6?
+  | No
+  +----------> Display menu again
+  |
+ Yes
+  v
+END
+
+Implementation notes:
+- The program stores up to 100 complaints in parallel arrays.
+- Complaint IDs begin at 1001 and increase by one for each registered complaint.
+- New complaints receive the Pending status.
+- Data exists only during the current program run.
+- Numeric input is expected at numeric prompts.
